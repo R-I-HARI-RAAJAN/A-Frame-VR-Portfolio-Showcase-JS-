@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A-Frame VR Portfolio Showcase</title>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <style>
+        /* Minimal CSS: Make the body take up the full viewport */
+        body {
+            margin: 0;
+            overflow: hidden; /* Prevent scrollbars from appearing */
+        }
+    </style>
+</head>
+<body>
+
+    <a-scene>
+
+        <a-sky color="#0099ff"></a-sky>
+
+        <a-plane
+            position="0 0 -4"
+            rotation="-90 0 0"
+            width="20"
+            height="20"
+            color="#444444"
+            material="metalness: 0.5; roughness: 0.5; src: #grid-texture"
+        ></a-plane>
+
+        <a-assets>
+            <img id="grid-texture" src="https://cdn.aframe.io/a-frame/images/assets/asset-test.png">
+        </a-assets>
+
+        <a-entity
+            camera
+            look-controls
+            wasd-controls
+            position="0 1.6 0"
+        ></a-entity>
+
+        <a-box
+            color="#a30000"
+            position="-3 2 -5"
+            rotation="0 45 0"
+            width="2"
+            height="2.5"
+            depth="0.1"
+            shadow
+            link="href: https://your-project-alpha-link.com; title: Project Alpha (Click to View)"
+        >
+            <a-text
+                value="Project ALPHA"
+                align="center"
+                color="#ffffff"
+                width="3"
+                position="0 0 0.06"
+            ></a-text>
+        </a-box>
+
+        <a-sphere
+            color="#0066a3"
+            radius="1.5"
+            position="3 2 -5"
+            shadow
+            link="href: https://your-project-beta-link.com; title: Project Beta (Click to View)"
+        >
+            <a-text
+                value="Project BETA"
+                align="center"
+                color="#ffffff"
+                width="3"
+                position="0 2 0"
+                rotation="0 0 0"
+            ></a-text>
+        </a-sphere>
+
+        <a-plane
+            position="0 2 -8"
+            rotation="0 0 0"
+            width="6"
+            height="4"
+            color="#ffffff"
+            src="https://aframe.io/images/aframe-logo.png" shadow
+            link="href: https://your-project-gamma-link.com; title: Project Gamma (Click to View)"
+        >
+            <a-text
+                value="Project GAMMA: Web Design"
+                align="center"
+                color="#ffffff"
+                width="6"
+                position="0 -2.5 0.05"
+            ></a-text>
+        </a-plane>
+
+        <a-light type="ambient" color="#bbbbff"></a-light>
+        <a-light type="directional" position="1 1 1" intensity="0.8" shadow></a-light>
+
+    </a-scene>
+</body>
+</html>
